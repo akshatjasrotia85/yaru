@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Yaru
+Description=Adaptation of GDM theme from Ubuntu 8.10 for Plymouth
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/Yaru
+ScriptFile=/usr/share/plymouth/themes/Yaru/Yaru.script

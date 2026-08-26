@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "Yaru",
+        "Name": "Yaru"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}
